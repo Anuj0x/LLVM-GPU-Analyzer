@@ -1,4 +1,3 @@
-# CUDAAdvisor v2.0
 
 A modern, high-performance LLVM-based runtime profiling and instrumentation framework for CUDA applications. This project provides comprehensive analysis capabilities for memory access patterns, call path tracking, and performance optimization of GPU kernels through advanced LLVM instrumentation.
 
@@ -307,70 +306,3 @@ ctest -V --output-on-failure
 make benchmark
 ./tests/cuda_advisor_benchmark
 ```
-
-## 🤝 Contributing
-
-Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-### Development Workflow
-
-1. **Clone and setup**
-   ```bash
-   git clone https://github.com/Anuj0x/cuda-advisor.git
-   cd cuda-advisor
-   ```
-
-2. **Create feature branch**
-   ```bash
-   git checkout -b feature/enhancement-name
-   ```
-
-3. **Development build**
-   ```bash
-   mkdir build && cd build
-   cmake .. -DCMAKE_BUILD_TYPE=Debug -DCUDA_ADVISOR_ENABLE_DEBUG=ON
-   make -j$(nproc)
-   ```
-
-4. **Validate changes**
-   ```bash
-   make test
-   ```
-
-### Development Standards
-
-- Modern C++17/20 idioms and patterns
-- LLVM coding conventions compliance
-- Comprehensive unit test coverage
-- Documentation for public APIs
-- Cross-platform compatibility
-
-## 📄 License
-
-Licensed under Apache License 2.0. See [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Creator
-
-**Anuj0x** - https://github.com/Anuj0x
-
-Expert in advanced AI/ML technologies with extensive experience in:
-- Programming & Scripting Languages
-- Deep Learning & State-of-the-Art AI Models
-- Generative Models & Autoencoders
-- Advanced Attention Mechanisms & Model Optimization
-- Multimodal Fusion & Cross-Attention Architectures
-- Reinforcement Learning & Neural Architecture Search
-- AI Hardware Acceleration & MLOps
-- Computer Vision & Image Processing
-- Data Management & Vector Databases
-- Agentic LLMs & Prompt Engineering
-- Forecasting & Time Series Models
-- Optimization & Algorithmic Techniques
-- Blockchain & Decentralized Applications
-- DevOps, Cloud & Cybersecurity
-- Quantum AI & Circuit Design
-- Web Development Frameworks
-
----
-
-**CUDAAdvisor v2.0** - Advanced GPU profiling for next-generation CUDA applications.
